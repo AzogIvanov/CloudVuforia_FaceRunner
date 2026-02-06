@@ -1,10 +1,19 @@
 # ninja log v5
 42	3083	7840332320005191	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	35213a08a6a27f30
-65	3095	7840332319554483	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	601953438020e244
-1	3154	7840332320976631	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	36363a9175827ece
-84	3220	7840332321498179	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	4521f894bc1a31e3
-14	3279	7840332322016095	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5590fa49264c6a4f
-53	3875	7840332328215703	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c28ecd432bfbbc7
-120	3890	7840332328351149	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d4f65034feb86231
-30	4125	7840332330588991	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	239b51becc41962d
 4126	4387	7840332333446941	C:/workspace/CloudVuforia/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/646w6ok6/obj/arm64-v8a/libgame.so	649092dfeaa47eb8
+65	3095	7840332319554483	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	601953438020e244
+120	3890	7840332328351149	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d4f65034feb86231
+1	3154	7840332320976631	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	36363a9175827ece
+14	3279	7840332322016095	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5590fa49264c6a4f
+84	3220	7840332321498179	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	4521f894bc1a31e3
+53	3875	7840332328215703	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c28ecd432bfbbc7
+30	4125	7840332330588991	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	239b51becc41962d
+30	2064	7918100148616383	GameActivity/CMakeFiles/game.dir/UGAEntry.cpp.o	601953438020e244
+41	2153	7918100148724313	GameActivity/CMakeFiles/game.dir/UGAConfiguration.cpp.o	36363a9175827ece
+87	2199	7918100149319108	GameActivity/CMakeFiles/game.dir/UGAInputKeyEvent.cpp.o	35213a08a6a27f30
+54	2202	7918100149685740	GameActivity/CMakeFiles/game.dir/UGAInputMotionEvent.cpp.o	4521f894bc1a31e3
+18	2291	7918100150665463	GameActivity/CMakeFiles/game.dir/UGADebug.cpp.o	5590fa49264c6a4f
+73	2942	7918100157214041	GameActivity/CMakeFiles/game.dir/UGAInput.cpp.o	c28ecd432bfbbc7
+117	3031	7918100158263026	GameActivity/CMakeFiles/game.dir/UGASoftKeyboard.cpp.o	d4f65034feb86231
+11	3193	7918100159987636	GameActivity/CMakeFiles/game.dir/UGAApplication.cpp.o	239b51becc41962d
+3193	3400	7918100162183754	C:/workspace/CloudVuforia/Library/Bee/Android/Prj/IL2CPP/Gradle/unityLibrary/build/intermediates/cxx/RelWithDebInfo/646w6ok6/obj/arm64-v8a/libgame.so	649092dfeaa47eb8

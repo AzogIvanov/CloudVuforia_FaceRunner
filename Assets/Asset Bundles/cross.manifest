@@ -1,0 +1,39 @@
+ManifestFileVersion: 0
+UnityVersion: 6000.0.60f1
+CRC: 1798764623
+Hashes:
+  AssetFileHash:
+    serializedVersion: 2
+    Hash: e964d7356d56cb72287aaf45a3e3e92e
+  TypeTreeHash:
+    serializedVersion: 2
+    Hash: 480047cee10d42a3816ae94031095b3a
+  IncrementalBuildHash:
+    serializedVersion: 2
+    Hash: dd913b3a40d6eed88ac40e6d79e9a42c
+HashAppended: 0
+ClassTypes:
+- Class: 1
+  Script: {instanceID: 0}
+- Class: 4
+  Script: {instanceID: 0}
+- Class: 21
+  Script: {instanceID: 0}
+- Class: 23
+  Script: {instanceID: 0}
+- Class: 28
+  Script: {instanceID: 0}
+- Class: 33
+  Script: {instanceID: 0}
+- Class: 43
+  Script: {instanceID: 0}
+- Class: 48
+  Script: {instanceID: 0}
+- Class: 90
+  Script: {instanceID: 0}
+- Class: 95
+  Script: {instanceID: 0}
+SerializeReferenceClassIdentifiers: []
+Assets:
+- "Assets/_DevOnly/\u0421eltic \u0441ross/prefab/\u0421eltic \u0441ross.prefab"
+Dependencies: []

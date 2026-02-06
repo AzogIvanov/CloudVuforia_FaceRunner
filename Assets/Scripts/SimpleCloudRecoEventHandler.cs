@@ -1,4 +1,5 @@
 using System.Collections;
+using System.Collections.Generic;
 using System.IO;
 using TMPro;
 using UnityEngine;
@@ -9,9 +10,9 @@ using static Vuforia.CloudRecoBehaviour;
 
 public class MetaDatos
 {
-    public string nombre;
+    public string name;
     public string URL;
-    public string puntuacion;
+    public string step;
 
     public static MetaDatos CreateFromJSON(string jsonString)
     {
@@ -32,16 +33,24 @@ public class SimpleCloudRecoEventHandler : MonoBehaviour
 
     public ImageTargetBehaviour ImageTargetTemplate;
     
-    public void generaPlanetaBuscar()
+    public void objectNameGenerator()
     {
-        string[] planetas = { "pikachu", "blasphemous", "kingslanding"};
+        string[] planetas = { "Manuscript", "MappaMundi", "Alchemy", "Engraving"};
 
         m_Object.text = planetas[Random.Range(0, planetas.Length + 1)];
     }
 
+    private Dictionary<string, Vector3> prefabScales = new Dictionary<string, Vector3>()
+    {
+        {"Manuscript", new Vector3(0.7f, 0.7f, 0.7f)},
+        {"MappaMundi", new Vector3(1f, 1f, 1f)},
+        {"Alchemy", new Vector3(0.7f, 0.7f, 0.7f)},
+        {"Engraving", new Vector3(1f, 1f, 1f)}
+    };
+
     private void Start()
     {
-        generaPlanetaBuscar();
+        objectNameGenerator();
     }
 
     // Register cloud reco callbacks
@@ -79,10 +88,20 @@ public class SimpleCloudRecoEventHandler : MonoBehaviour
             string[] allAssetNames = bundle.GetAllAssetNames();
             string gameObjectName = Path.GetFileNameWithoutExtension(allAssetNames[0]).ToString();
             GameObject objectFound = bundle.LoadAsset(gameObjectName) as GameObject;
-            objectFound.transform.localScale = new Vector3(0.2f, 0.2f, 0.2f);
             instancia = Instantiate(objectFound, transform.position, transform.rotation);
             instancia.transform.SetParent(ImageTargetTemplate.transform);
             instancia.transform.localPosition = new Vector3(0, 0, 0.1f);
+            instancia.transform.localRotation = Quaternion.identity;
+
+            Vector3 scale;
+            if (prefabScales.TryGetValue(objectFound.name, out scale))
+            {
+                instancia.transform.localScale = scale;
+            }
+            else
+            {
+                instancia.transform.localScale = Vector3.one * 1f;
+            }
 
         }
     }
@@ -125,7 +144,7 @@ public class SimpleCloudRecoEventHandler : MonoBehaviour
 
         // Store the target metadata
         // mTargetMetadata = cloudRecoSearchResult.MetaData;
-        mTargetMetadata = datos.nombre;
+        mTargetMetadata = datos.name;
 
         // Stop the scanning by disabling the behaviour
         mCloudRecoBehaviour.enabled = false;
