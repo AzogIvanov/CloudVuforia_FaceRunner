@@ -13,9 +13,6 @@ public class PlayerJump : MonoBehaviour
             Debug.Log("Tocó el suelo");
         }
 
-
-
-
     }
     private void OnTriggerEnter(Collider other)
     {

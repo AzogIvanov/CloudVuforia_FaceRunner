@@ -39,7 +39,7 @@ public class TrackSpawner : MonoBehaviour
     void SpawnPiece()
     {
         GameObject piece = Instantiate(trackPrefab);
-        piece.transform.position = new Vector3(0, -0.3f, spawnZ);
+        piece.transform.position = new Vector3(0, -0f, spawnZ);
 
         // Posible obstáculo
         if (Random.value < obstacleChance)
